@@ -1,0 +1,8 @@
+ACDR Website Changelog
+
+Version 1.1
+
+- Added Admin Portal
+- Added Internal Documents
+- Added Custom Error Pages
+- Improved monitoring preparation

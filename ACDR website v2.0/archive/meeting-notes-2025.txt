@@ -1,0 +1,12 @@
+ACDR Meeting Notes - 2025
+
+Topics:
+
+- Migration to new employee portal.
+- Internal network improvements.
+- Backup system updates.
+
+Old services should remain available until migration is complete.
+
+Next review:
+Q1 2026

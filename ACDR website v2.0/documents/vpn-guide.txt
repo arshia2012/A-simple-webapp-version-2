@@ -1,0 +1,11 @@
+ACDR VPN Guide
+
+Remote access is provided for authorized employees.
+
+VPN Gateway:
+vpn.acdr.local
+
+Authentication:
+Company credentials required.
+
+For connection problems contact IT Department.

@@ -1,0 +1,16 @@
+ACDR Deployment Notes
+
+Server:
+Ubuntu Server
+
+Web Server:
+Nginx
+
+Application:
+Node.js Express
+
+Reverse Proxy:
+Enabled
+
+Logs:
+Nginx access/error logs

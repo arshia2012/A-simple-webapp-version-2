@@ -1,0 +1,10 @@
+User-agent: *
+
+Disallow: /admin/
+Disallow: /backup/
+Disallow: /old/
+Disallow: /archive/
+
+Allow: /
+
+Sitemap: /sitemap.xml

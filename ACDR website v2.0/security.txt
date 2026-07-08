@@ -1,0 +1,15 @@
+ACDR Security Contact
+
+Contact:
+security@acdr.local
+
+Policy:
+Security researchers can report vulnerabilities through the official channel.
+
+Response Time:
+Within 7 business days.
+
+Supported Systems:
+- ACDR Intranet
+- Employee Portal
+- Web Services

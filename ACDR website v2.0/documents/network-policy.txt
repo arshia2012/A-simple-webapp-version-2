@@ -1,0 +1,13 @@
+ACDR Network Policy
+
+Rules:
+
+- Do not share company credentials.
+- External USB devices require approval.
+- Internal systems are restricted.
+- Employees must update passwords regularly.
+
+Managed Services:
+- Intranet
+- Employee Portal
+- VPN Gateway
